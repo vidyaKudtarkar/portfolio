@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vidya Berde — Portfolio</title>
+    <meta name="description" content="Personal portfolio showcasing skills, projects, and resume." />
+    <meta name="theme-color" content="#8b5cf6" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vidya Berde — Portfolio" />
+    <meta property="og:description" content="Personal portfolio showcasing skills, projects, and resume." />
+    <meta property="og:image" content="assets/og-image.svg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vidya Berde — Portfolio" />
+    <meta name="twitter:description" content="Personal portfolio showcasing skills, projects, and resume." />
+    <meta name="twitter:image" content="assets/og-image.svg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Vidya Berde",
+        "url": "",
+        "jobTitle": "Software Developer",
+        "image": "assets/og-image.svg",
+        "sameAs": [
+          "https://www.linkedin.com/in/vidya-kudtarkar/"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Homepage">&lt;VidyaBerde /&gt;</a>
+        <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+          <ul>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#skills">Skills</a></li>
+            <li><a class="nav-link" href="#projects">Projects</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+            <li><a class="nav-link" href="resume.html" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+            <span class="icon" aria-hidden="true">🌞</span>
+          </button>
+          <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="home" class="section hero reveal">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <p class="eyebrow">Hello, I'm</p>
+            <h1>Vidya Berde</h1>
+            <p class="lead">Sr. UI Developer crafting intuitive, performant, and accessible interfaces.</p>
+            <p class="typing">I build <span id="typing" aria-live="polite"></span></p>
+            <ul class="badges" aria-label="Highlights">
+              <li>Sr. UI Developer</li>
+              <li>Mumbai, India</li>
+              <li>10+ years experience</li>
+            </ul>
+            <div class="cta-group">
+              <a class="btn primary" href="resume.html">View Resume</a>
+              <a class="btn" href="#projects">See Projects</a>
+            </div>
+            <ul class="socials">
+              <li><a href="https://github.com/vidyaKudtarkar" aria-label="GitHub" rel="noopener" target="_blank">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/vidya-kudtarkar/" aria-label="LinkedIn" rel="noopener" target="_blank">LinkedIn</a></li>
+              <li><a href="mailto:vidya.kudtarkar90@gmail.com
+" aria-label="Email" rel="noopener" target="_blank">Email</a></li>
+            </ul>
+          </div>
+          <div class="hero-media">
+            <img class="avatar" src="assets/avatar.png" alt="Portrait of Vidya Berde" width="320" height="320" decoding="async" />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section reveal">
+        <div class="container">
+          <h2>About</h2>
+          <p>
+           I'm Vidya, a Senior Frontend Developer with over 10 years of experience building modern, responsive, and user-focused web applications. I enjoy transforming ideas into intuitive digital experiences using React, JavaScript, HTML, CSS, and modern frontend technologies.<br>
+
+Throughout my career, I've worked on scalable products, reusable component libraries, performance optimization, and responsive user interfaces. I believe great software is built by combining clean, maintainable code with thoughtful user experience and close collaboration.<br>
+
+I'm passionate about continuous learning and staying current with evolving technologies. Recently, I've been exploring AI-assisted development, modern frontend architecture, Node.js, cloud technologies, and advanced performance optimization to expand my skill set.<br>
+
+Outside of coding, I enjoy solving technical challenges, learning new tools, mentoring when possible, and building personal projects that help me grow as a developer. I'm always looking for opportunities to contribute to innovative teams, solve meaningful problems, and create products that make a real impact.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section reveal">
+        <div class="container">
+          <h2>Skills</h2>
+          <ul class="chip-list" aria-label="Skills">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React.js</li>
+            <li>UI Component Development</li>
+            <li>Performance Optimization</li>
+            <li>Accessibility</li>
+            <li>TailwindCSS</li>
+            <li>Sass/Less</li>
+            <li>Bootstrap 5</li>
+            <li>Node.js</li>
+            <li>REST APIs (basic)</li>
+            <li>Git</li>
+            <li>Jira</li>
+            <li>Adobe Photoshop</li>
+            <li>Code Review</li>
+            <li>Mentoring</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" class="section reveal">
+        <div class="container">
+          <h2>Projects</h2>
+          <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="contact" class="section reveal">
+        <div class="container">
+          <h2>Contact</h2>
+          <p>
+            Want to collaborate or have a question?
+            <a href="mailto:vidyaberde@gmail.com">Email me</a> and I'll get back to you.
+          </p>
+          <div class="copy-group">
+            <button id="copy-email" class="btn" data-email="vidyaberde@gmail.com">Copy email</button>
+            <span id="copy-status" class="copy-status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Vidya Berde. All rights reserved.</p>
+        <a class="back-to-top" href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <dialog id="project-modal" aria-label="Project details">
+      <article class="modal-content">
+        <header class="modal-header">
+          <h3 id="modal-title"></h3>
+          <button id="modal-close" class="icon-btn" aria-label="Close">✕</button>
+        </header>
+        <div id="modal-body"></div>
+      </article>
+    </dialog>
+
+    <script src="script.js" defer></script>
+  </body>
+  <noscript>
+    <style>
+      .reveal { opacity: 1; transform: none; }
+    </style>
+  </noscript>
+  </html>
+

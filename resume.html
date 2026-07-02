@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vidya Berde — Resume</title>
+    <meta name="description" content="Resume of Vidya Berde" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .resume { padding: 48px 0; }
+      .resume h1 { margin: 0 0 0.25rem 0; font-size: 2rem; }
+      .resume .muted { color: var(--muted); margin: 0; }
+      .resume section { margin-top: 2rem; }
+      .resume h2 { font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.04em; }
+      .resume .item { margin-top: 1rem; }
+      .resume .item h3 { margin: 0; }
+      .resume .item .meta { color: var(--muted); margin: 0.25rem 0 0.5rem 0; }
+      .resume ul { margin: 0.5rem 0 0 1.25rem; }
+      .resume-actions { display: flex; gap: 0.5rem; margin-top: 1rem; }
+      @media print {
+        .site-header, .site-footer, .resume-actions { display: none !important; }
+        .resume { padding-top: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Homepage">&lt;VidyaBerde /&gt;</a>
+        <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+          <ul>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a aria-current="page">Resume</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+            <span class="icon" aria-hidden="true">🌞</span>
+          </button>
+          <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="resume">
+        <div class="container">
+          <h1>Vidya Vishnu Berde</h1>
+          <p class="muted">Andheri East, Mumbai, India <br>
+            vidya.kudtarkar90@gmail.com <br>
+            linkedin.com/in/vidya-kudtarkar/  <br>
+            github.com/vidyaKudtarkar<br>
+              +91 9664586794</p>
+          <div class="resume-actions">
+            <button class="btn primary" onclick="window.print()">Print / Save PDF</button>
+            <a class="btn" href="index.html">Back to Portfolio</a>
+          </div>
+
+          <section>
+            <h2>Summary</h2>
+            <p>
+              Immediate Joiner | Frontend Developer | UI Developer | ReactJS | JavaScript (ES6+) |  Bootstrap, Material UI, HTML5, CSS3 | Building Scalable, Responsive, and User-Friendly Interfaces
+            </p>
+            <p>I build fast, scalable, and user-centric web applications with over 10 years of experience in modern frontend development. Passionate about creating seamless digital experiences through clean code, performance optimization, and intuitive UI.</p>
+          </section>
+
+          <section>
+            <h2>Experience</h2>
+            <div class="item">
+              <h3>Play Games 24x7 Pvt. Ltd., Goregaon — Sr. UI Developer</h3>
+              <p class="meta">Feb 2019 – Oct 2025 · Mumbai, India</p>
+              <ul>
+                <li>Built and optimized leaderboard and promotional UI components using React.js and JavaScript (ES6+).</li>
+                <li>Automated static zone creation, PSD-to-HTML conversion, and CSV-driven UI population, reducing manual turnaround time.</li>
+                <li>Implemented a Quiz feature with local storage, enabling saved progress and retry options.</li>
+                <li>Integrated Login API to fetch and display user details dynamically, improving personalization and engagement.</li>
+                <li>Collaborated with cross-functional teams to deliver responsive, scalable, and user-focused applications.</li>
+                <li>Enhanced performance, accessibility, and reusability by centralizing CSS/JS libraries.</li>
+                <li>Led code reviews and mentored junior developers to elevate coding standards and productivity.</li>
+                <li>Developed reusable React.js UI components adhering to best practices and design guidelines.</li>
+                <li>Optimized UI load performance via lazy loading, code splitting, and minimizing render-blocking resources.</li>
+                <li>Translated UX/UI wireframes and mockups into high-quality interactive interfaces.</li>
+              </ul>
+            </div>
+            <div class="item">
+              <h3>Kush Infosystems Pvt. Ltd., Andheri — Web Developer</h3>
+              <p class="meta">Feb 2017 – Feb 2019 · Mumbai, India</p>
+              <ul>
+                <li>Converted Photoshop (PSD) designs into pixel-perfect, cross-browser websites using HTML5, CSS3, JavaScript, jQuery, Bootstrap, Sass, and Less.</li>
+                <li>Built modular and maintainable CSS architectures leveraging Sass/Less preprocessors.</li>
+                <li>Customized and maintained WordPress themes with seamless deployment via FTP.</li>
+                <li>Optimized websites for mobile-first design, improving performance and user experience across devices.</li>
+              </ul>
+            </div>
+            <div class="item">
+              <h3>PNS Technology Pvt. Ltd., Borivali — Web Designer</h3>
+              <p class="meta">Jun 2014 – Jan 2017 · Mumbai, India</p>
+              <ul>
+                <li>Implemented UI/UX best practices to improve website accessibility and performance.</li>
+                <li>Managed multiple web design projects from concept to deployment within stipulated deadlines.</li>
+                <li>Conducted usability testing and gathered feedback to optimize site design and functionality.</li>
+                <li>Created and maintained engaging website layouts with HTML, CSS, and JavaScript aligned to branding.</li>
+                <li>Designed and developed responsive web layouts using modern web technologies.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section>
+            <h2>Education</h2>
+            <div class="item">
+              <h3>B.Sc. (Computer Science) — N. G. Acharya College Chembur, University of Mumbai</h3>
+              <p class="meta">2011 · 2nd class</p>
+            </div>
+            <div class="item">
+              <h3>H.S.C — Maharashtra Board</h3>
+              <p class="meta">2008 · 1st class</p>
+            </div>
+            <div class="item">
+              <h3>S.S.C — Maharashtra Board</h3>
+              <p class="meta">2006 · 1st class with Distinction</p>
+            </div>
+          </section>
+
+          <section>
+            <h2>Skills</h2>
+            <ul class="chip-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>React.js</li>
+              <li>UI Component Development</li>
+              <li>Code Review</li>
+              <li>Mentoring</li>
+              <li>Performance Optimization</li>
+              <li>API Integration</li>
+              <li>PSD-to-HTML Conversion</li>
+              <li>TailwindCSS</li>
+              <li>Sass/Less</li>
+              <li>Bootstrap 5</li>
+              <li>REST APIs (basic)</li>
+              <li>Node.js</li>
+              <li>Git</li>
+              <li>Jira</li>
+              <li>Adobe Photoshop</li>
+              <li>VS Code</li>
+              <li>Cursor</li>
+              <li>Python (Basic)</li>
+            </ul>
+            <h2>Languages</h2>
+            <ul class="chip-list">
+              <li>English</li>
+              <li>Hindi</li>
+              <li>Marathi</li>
+            </ul>
+            <h2>Hobbies</h2>
+            <ul class="chip-list">
+              <li>Listening Music</li>
+              <li>Reading Books</li>
+              <li>Internet surfing</li>
+            </ul>
+            <h2>Courses</h2>
+            <div class="item">
+              <h3>Maharashtra state Certificate in Information Technology (MS CIT)</h3>
+              <p class="meta">Oct 2011 · Qualified with 'A' grade</p>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Vidya Berde. All rights reserved.</p>
+        <a class="back-to-top" href="#main">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+  </html>
+
